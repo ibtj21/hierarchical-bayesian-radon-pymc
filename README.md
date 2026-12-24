@@ -51,9 +51,6 @@ Then open the main notebook and run all cells. Sampling takes a few minutes, dep
 Team of four:
 
 - **Hana Hailemariam Gashaw**: led prior specification and the model-building sequence across the pooling spectrum; presented these sections.
-- **<Teammate 2>**: <contribution>
-- **<Teammate 3>**: <contribution>
-- **<Teammate 4>**: <contribution>
 
 All modelling decisions were discussed and agreed within the group.
 
