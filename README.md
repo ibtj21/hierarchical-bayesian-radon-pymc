@@ -31,9 +31,8 @@ Radon is measured in homes across many counties, and some counties have only a h
 
 ```
 ├── README.md
+├── LICENSE
 ├── <notebook name>.ipynb      # main analysis
-├── data/                      # radon dataset
-├── figures/                   # exported plots
 └── slides/                    # presentation deck
 ```
 
