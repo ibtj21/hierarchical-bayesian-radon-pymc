@@ -32,9 +32,9 @@ Radon is measured in homes across many counties, and some counties have only a h
 ```
 ├── README.md
 ├── LICENSE
-├── <notebook name>.ipynb      # main analysis
-├── requirments.txt
-└── slides/                    # presentation deck
+├── requirements.txt
+├── radon_hierarchical_bayes_MN_FINAL.ipynb   # main analysis
+└── Radon_Hierarchical_Bayes_Deck.pptx        # presentation deck
 ```
 
 ## How to run
