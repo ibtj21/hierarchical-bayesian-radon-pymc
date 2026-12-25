@@ -33,14 +33,15 @@ Radon is measured in homes across many counties, and some counties have only a h
 ├── README.md
 ├── LICENSE
 ├── <notebook name>.ipynb      # main analysis
+├── requirments.txt
 └── slides/                    # presentation deck
 ```
 
 ## How to run
 
 ```bash
-pip install pymc arviz numpy pandas matplotlib
-jupyter notebook
+pip install -r requirements.txt
+jupyter notebook radon_hierarchical_bayes_MN_FINAL.ipynb
 ```
 
 Then open the main notebook and run all cells. Sampling takes a few minutes, depending on your machine.
