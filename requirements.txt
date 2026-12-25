@@ -1,0 +1,11 @@
+# Versions used in the notebook (Python 3.12)
+pymc==5.28.5
+arviz==0.22.0
+
+# Data and plotting
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+
+jupyter
