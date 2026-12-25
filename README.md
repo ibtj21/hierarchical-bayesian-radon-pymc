@@ -48,11 +48,14 @@ Then open the main notebook and run all cells. Sampling takes a few minutes, dep
 
 ## Team and contributions
 
-Team of four:
+Team of four. Work was divided mainly so that each member could lead part of the presentation, and the boundaries were not strict: methods, modelling choices and interpretations were developed together, and all final decisions were made after group discussion.
 
-- **Hana Hailemariam Gashaw**: led prior specification and the model-building sequence across the pooling spectrum; presented these sections.
+Main areas of focus:
 
-All modelling decisions were discussed and agreed within the group.
+- **Kemo Dibassy**: research question, data preparation, exploratory data analysis and model specification.
+- **Hana Hailemariam Gashaw**: prior specification and the model-building sequence, starting from the complete- and no-pooling baselines.
+- **Snit Teshome**: the partial-pooling models and the final model with county-level soil uranium.
+- **Betelhem Kebede**: convergence diagnostics, shrinkage, posterior predictive checks, prior sensitivity analysis, model comparison (PSIS-LOO/WAIC) and conclusions.
 
 ## Reference
 
